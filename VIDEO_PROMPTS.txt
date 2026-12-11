@@ -1,0 +1,27 @@
+TUMBLE COFFEE WEBSITE — AI VIDEO PROMPTS
+Create each clip separately. Use 16:9 landscape, 6–8 seconds, photorealistic premium coffee commercial, warm dark espresso-brown colour grade, soft amber highlights, cinematic macro photography, realistic physics, no text, no logo, no watermark, no people speaking. Keep camera movement smooth and subtle. Export MP4 (H.264), 1920x1080. These filenames match the website video slots.
+
+01 — FRESH BEANS FALLING
+Filename: 01-beans-falling.mp4
+Prompt:
+Ultra-photorealistic cinematic macro commercial shot of freshly roasted glossy Arabica coffee beans falling in slow motion from above into a shallow dark walnut wooden roasting tray. Individual beans tumble, rotate and bounce naturally, a few beans rolling toward the camera. Rich deep espresso-brown background, warm golden side light, delicate floating coffee dust, beautiful tactile texture, shallow depth of field, premium artisan coffee brand aesthetic. Camera locked in a close macro composition with a very gentle push-in. Seamless-feeling motion, no hands, no text, no labels, no watermark.
+
+02 — GRINDING COFFEE
+Filename: 02-grinding-coffee.mp4
+Prompt:
+Ultra-realistic premium coffee commercial, extreme close-up of whole roasted coffee beans dropping into a high-end matte black espresso burr grinder. The grinder starts smoothly; beans feed into the burrs and become fine aromatic coffee grounds falling in a soft steady stream into a metal dosing cup. Warm amber rim lighting, dark chocolate-brown studio background, subtle coffee particles, precise mechanical details, tactile macro lens, slow controlled camera slide, shallow depth of field. Realistic coffee grinding physics, no visible brand, no text, no watermark.
+
+03 — ESPRESSO EXTRACTION
+Filename: 03-espresso-extraction.mp4
+Prompt:
+Photorealistic cinematic macro shot of a professional stainless-steel espresso machine extracting a perfect espresso into a small warm-white ceramic espresso cup. A thin dark caramel stream flows from the portafilter spouts, gradually filling the cup; rich golden crema forms naturally on the surface. Dramatic warm side lighting, deep espresso-brown background, subtle reflections on brushed metal, beautiful steam, luxurious specialty coffee advertisement, close-up camera with a very slow push-in, realistic liquid physics, no hands, no logos, no text, no watermark.
+
+04 — THE FINISHED CUP
+Filename: 04-cup-of-coffee.mp4
+Prompt:
+Premium photorealistic coffee brand hero shot: a freshly pulled espresso in a small handmade ivory ceramic cup on a matching saucer, rich golden crema with delicate natural patterns, a few roasted coffee beans scattered tastefully on a dark walnut tabletop. Soft warm morning sunlight and amber rim light, deep moody espresso-brown background, faint steam rising gently, cinematic shallow depth of field, elegant minimal composition, camera makes a slow smooth orbit/push-in, refined artisan roastery commercial, no text, no logo, no watermark.
+
+OPTIONAL 05 — COFFEE BAG / PRODUCT SHOT
+Filename: 05-coffee-bag.mp4
+Prompt:
+Luxury artisan coffee product commercial, a minimal matte dark-brown coffee pouch standing on a dark walnut counter beside a small pile of roasted coffee beans and a ceramic espresso cup. Warm amber studio lighting, elegant soft shadows, rich tactile paper texture, slow cinematic camera slide from left to right, premium specialty coffee photography. Keep the pouch completely blank with no lettering, no fake labels, no logo, no text, no watermark.
